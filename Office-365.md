@@ -19,4 +19,4 @@ Price sheets:
 - [M365 non-profit pricing](https://www.microsoft.com/en-us/microsoft-365/nonprofit/plans-and-pricing?rtc=1&activetab=tab%3aprimaryr1)
 - [AAD pricing](https://www.microsoft.com/en-us/security/business/identity-access-management/azure-ad-pricing)
 
-Features like condition access require AAD P1, which is included in M365 E3.
+Features like conditional access require AAD P1, which is included in M365 E3.
